@@ -1,0 +1,2882 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ISTs — Prevenção e Saúde Sexual</title>
+
+    <meta name="description"
+          content="Trabalho escolar sobre Infecções Sexualmente Transmissíveis, prevenção e saúde sexual.">
+
+    <style>
+
+        /* =====================================================
+           CONFIGURAÇÕES GERAIS
+        ===================================================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f8fc;
+            color: #243447;
+            line-height: 1.7;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        :root {
+
+            --azul: #075985;
+            --azul-escuro: #063b5c;
+            --azul-claro: #e0f2fe;
+
+            --verde: #059669;
+            --verde-claro: #d1fae5;
+
+            --vermelho: #dc2626;
+            --vermelho-claro: #fee2e2;
+
+            --amarelo: #f59e0b;
+            --amarelo-claro: #fef3c7;
+
+            --roxo: #7c3aed;
+            --roxo-claro: #ede9fe;
+
+            --branco: #ffffff;
+            --cinza: #64748b;
+            --cinza-claro: #e2e8f0;
+
+            --sombra:
+                0 15px 40px rgba(15, 23, 42, 0.10);
+
+            --raio: 22px;
+        }
+
+
+        /* =====================================================
+           HEADER
+        ===================================================== */
+
+        header {
+
+            min-height: 100vh;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    rgba(3, 105, 161, 0.96),
+                    rgba(6, 59, 92, 0.98)
+                );
+
+            color: white;
+
+            position: relative;
+
+            overflow: hidden;
+        }
+
+
+        header::before {
+
+            content: "";
+
+            position: absolute;
+
+            width: 450px;
+            height: 450px;
+
+            border-radius: 50%;
+
+            background:
+                rgba(255,255,255,0.08);
+
+            top: -150px;
+            right: -100px;
+        }
+
+
+        header::after {
+
+            content: "";
+
+            position: absolute;
+
+            width: 300px;
+            height: 300px;
+
+            border-radius: 50%;
+
+            background:
+                rgba(255,255,255,0.06);
+
+            bottom: -120px;
+            left: -80px;
+        }
+
+
+        /* =====================================================
+           MENU
+        ===================================================== */
+
+        nav {
+
+            position: relative;
+
+            z-index: 5;
+
+            max-width: 1200px;
+
+            margin: auto;
+
+            padding: 25px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: space-between;
+        }
+
+
+        .logo {
+
+            font-size: 1.25rem;
+
+            font-weight: 800;
+
+            display: flex;
+
+            align-items: center;
+
+            gap: 10px;
+        }
+
+
+        .logo-icon {
+
+            width: 42px;
+            height: 42px;
+
+            border-radius: 50%;
+
+            background: white;
+
+            color: var(--azul);
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            font-size: 1.4rem;
+        }
+
+
+        .menu {
+
+            display: flex;
+
+            gap: 8px;
+
+            flex-wrap: wrap;
+
+            justify-content: center;
+        }
+
+
+        .menu a {
+
+            padding: 9px 13px;
+
+            border-radius: 30px;
+
+            font-size: 0.9rem;
+
+            transition: 0.3s;
+        }
+
+
+        .menu a:hover {
+
+            background:
+                rgba(255,255,255,0.15);
+        }
+
+
+        /* =====================================================
+           HERO
+        ===================================================== */
+
+        .hero {
+
+            position: relative;
+
+            z-index: 2;
+
+            max-width: 1200px;
+
+            margin: auto;
+
+            min-height:
+                calc(100vh - 90px);
+
+            display: grid;
+
+            grid-template-columns:
+                1.1fr 0.9fr;
+
+            align-items: center;
+
+            gap: 50px;
+
+            padding:
+                50px 25px 100px;
+        }
+
+
+        .hero-text h1 {
+
+            font-size:
+                clamp(2.7rem, 6vw, 5.4rem);
+
+            line-height: 1.05;
+
+            margin-bottom: 25px;
+
+            letter-spacing: -2px;
+        }
+
+
+        .hero-text h1 span {
+
+            color: #7dd3fc;
+        }
+
+
+        .hero-text p {
+
+            max-width: 650px;
+
+            font-size: 1.2rem;
+
+            color: #e0f2fe;
+
+            margin-bottom: 35px;
+        }
+
+
+        .tag {
+
+            display: inline-block;
+
+            padding: 8px 16px;
+
+            border-radius: 50px;
+
+            background:
+                rgba(255,255,255,0.12);
+
+            border:
+                1px solid rgba(255,255,255,0.2);
+
+            margin-bottom: 20px;
+
+            font-size: 0.9rem;
+        }
+
+
+        .btn {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            gap: 8px;
+
+            padding: 14px 22px;
+
+            border-radius: 50px;
+
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+
+        .btn-primary {
+
+            background: white;
+
+            color: var(--azul);
+        }
+
+
+        .btn-primary:hover {
+
+            transform:
+                translateY(-3px);
+
+            box-shadow:
+                0 10px 30px
+                rgba(0,0,0,0.18);
+        }
+
+
+        /* =====================================================
+           CARD DO HERO
+        ===================================================== */
+
+        .hero-card {
+
+            background:
+                rgba(255,255,255,0.10);
+
+            backdrop-filter: blur(15px);
+
+            border:
+                1px solid rgba(255,255,255,0.2);
+
+            border-radius: 35px;
+
+            padding: 35px;
+
+            box-shadow:
+                0 30px 70px
+                rgba(0,0,0,0.18);
+        }
+
+
+        .hero-card-image {
+
+            background: white;
+
+            border-radius: 25px;
+
+            overflow: hidden;
+
+            margin-bottom: 20px;
+        }
+
+
+        .hero-card-image img {
+
+            width: 100%;
+
+            height: 280px;
+
+            object-fit: contain;
+
+            padding: 15px;
+        }
+
+
+        .hero-card h3 {
+
+            margin-bottom: 8px;
+
+            font-size: 1.4rem;
+        }
+
+
+        .hero-card p {
+
+            color: #dbeafe;
+
+            font-size: 0.95rem;
+        }
+
+
+        /* =====================================================
+           SEÇÕES
+        ===================================================== */
+
+        section {
+
+            padding: 90px 25px;
+        }
+
+
+        .container {
+
+            max-width: 1200px;
+
+            margin: auto;
+        }
+
+
+        .section-title {
+
+            text-align: center;
+
+            margin-bottom: 50px;
+        }
+
+
+        .section-title .number {
+
+            display: inline-block;
+
+            background: var(--azul-claro);
+
+            color: var(--azul);
+
+            font-weight: bold;
+
+            padding: 7px 15px;
+
+            border-radius: 50px;
+
+            margin-bottom: 15px;
+        }
+
+
+        .section-title h2 {
+
+            font-size:
+                clamp(2rem, 4vw, 3rem);
+
+            color: #102a43;
+
+            margin-bottom: 12px;
+        }
+
+
+        .section-title p {
+
+            color: var(--cinza);
+
+            max-width: 700px;
+
+            margin: auto;
+        }
+
+
+        /* =====================================================
+           CARDS
+        ===================================================== */
+
+        .cards {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(3, 1fr);
+
+            gap: 25px;
+        }
+
+
+        .card {
+
+            background: white;
+
+            padding: 30px;
+
+            border-radius: var(--raio);
+
+            box-shadow: var(--sombra);
+
+            border:
+                1px solid #edf2f7;
+
+            transition: 0.35s;
+        }
+
+
+        .card:hover {
+
+            transform:
+                translateY(-8px);
+
+            box-shadow:
+                0 25px 55px
+                rgba(15,23,42,0.14);
+        }
+
+
+        .icon {
+
+            width: 58px;
+            height: 58px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            border-radius: 17px;
+
+            font-size: 1.7rem;
+
+            margin-bottom: 20px;
+        }
+
+
+        .icon-blue {
+
+            background:
+                var(--azul-claro);
+        }
+
+
+        .icon-green {
+
+            background:
+                var(--verde-claro);
+        }
+
+
+        .icon-red {
+
+            background:
+                var(--vermelho-claro);
+        }
+
+
+        .icon-yellow {
+
+            background:
+                var(--amarelo-claro);
+        }
+
+
+        .icon-purple {
+
+            background:
+                var(--roxo-claro);
+        }
+
+
+        .card h3 {
+
+            margin-bottom: 10px;
+
+            color: #102a43;
+        }
+
+
+        .card p {
+
+            color: var(--cinza);
+        }
+
+
+        /* =====================================================
+           DIVISÃO TEXTO + IMAGEM
+        ===================================================== */
+
+        .split {
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 50px;
+
+            align-items: center;
+        }
+
+
+        .image-box {
+
+            background: white;
+
+            border-radius: 30px;
+
+            padding: 20px;
+
+            box-shadow: var(--sombra);
+
+            overflow: hidden;
+        }
+
+
+        .image-box img {
+
+            width: 100%;
+
+            height: 420px;
+
+            object-fit: contain;
+
+            border-radius: 20px;
+        }
+
+
+        .content h3 {
+
+            font-size: 2rem;
+
+            color: #102a43;
+
+            margin-bottom: 20px;
+        }
+
+
+        .content p {
+
+            margin-bottom: 20px;
+
+            color: var(--cinza);
+        }
+
+
+        .check-list {
+
+            list-style: none;
+        }
+
+
+        .check-list li {
+
+            display: flex;
+
+            align-items: flex-start;
+
+            gap: 12px;
+
+            margin: 13px 0;
+        }
+
+
+        .check {
+
+            flex-shrink: 0;
+
+            width: 25px;
+            height: 25px;
+
+            border-radius: 50%;
+
+            background:
+                var(--verde-claro);
+
+            color: var(--verde);
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            font-weight: bold;
+        }
+
+
+        /* =====================================================
+           FUNDO AZUL
+        ===================================================== */
+
+        .blue-section {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #075985,
+                    #0c4a6e
+                );
+
+            color: white;
+        }
+
+
+        .blue-section
+        .section-title h2 {
+
+            color: white;
+        }
+
+
+        .blue-section
+        .section-title p {
+
+            color: #dbeafe;
+        }
+
+
+        .blue-section
+        .section-title .number {
+
+            background:
+                rgba(255,255,255,0.12);
+
+            color: #bae6fd;
+        }
+
+
+        .blue-card {
+
+            background:
+                rgba(255,255,255,0.09);
+
+            border:
+                1px solid
+                rgba(255,255,255,0.12);
+
+            box-shadow: none;
+        }
+
+
+        .blue-card h3 {
+
+            color: white;
+        }
+
+
+        .blue-card p {
+
+            color: #dbeafe;
+        }
+
+
+        /* =====================================================
+           PRESERVATIVOS
+        ===================================================== */
+
+        .preservativos {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, 1fr);
+
+            gap: 30px;
+
+            margin-top: 40px;
+        }
+
+
+        .preservativo-card {
+
+            background: white;
+
+            border-radius: 28px;
+
+            overflow: hidden;
+
+            box-shadow: var(--sombra);
+        }
+
+
+        .preservativo-card img {
+
+            width: 100%;
+
+            height: 300px;
+
+            object-fit: contain;
+
+            background: #f8fafc;
+
+            padding: 20px;
+        }
+
+
+        .preservativo-content {
+
+            padding: 25px;
+        }
+
+
+        .preservativo-content h3 {
+
+            color: var(--azul);
+
+            margin-bottom: 10px;
+        }
+
+
+        /* =====================================================
+           PREP E PEP
+        ===================================================== */
+
+        .prep-pep {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, 1fr);
+
+            gap: 30px;
+        }
+
+
+        .prep-card {
+
+            background: white;
+
+            padding: 35px;
+
+            border-radius: 28px;
+
+            box-shadow: var(--sombra);
+
+            border-top:
+                7px solid var(--roxo);
+        }
+
+
+        .pep-card {
+
+            background: white;
+
+            padding: 35px;
+
+            border-radius: 28px;
+
+            box-shadow: var(--sombra);
+
+            border-top:
+                7px solid var(--vermelho);
+        }
+
+
+        .prep-card h3,
+        .pep-card h3 {
+
+            font-size: 1.7rem;
+
+            margin-bottom: 15px;
+        }
+
+
+        .prep-card h3 {
+
+            color: #6d28d9;
+        }
+
+
+        .pep-card h3 {
+
+            color: #b91c1c;
+        }
+
+
+        .prep-card p,
+        .pep-card p {
+
+            color: var(--cinza);
+
+            margin-bottom: 12px;
+        }
+
+
+        .prep-card strong {
+
+            color: #6d28d9;
+        }
+
+
+        .pep-card strong {
+
+            color: #b91c1c;
+        }
+
+
+        /* COMPARAÇÃO */
+
+        .comparison {
+
+            margin-top: 40px;
+
+            background: white;
+
+            border-radius: 28px;
+
+            padding: 35px;
+
+            box-shadow: var(--sombra);
+        }
+
+
+        .comparison h3 {
+
+            text-align: center;
+
+            color: #102a43;
+
+            margin-bottom: 25px;
+
+            font-size: 1.6rem;
+        }
+
+
+        .comparison-grid {
+
+            display: grid;
+
+            grid-template-columns:
+                1fr 1fr;
+
+            gap: 20px;
+        }
+
+
+        .comparison-prep {
+
+            background: #f5f3ff;
+
+            padding: 25px;
+
+            border-radius: 18px;
+
+            border-left:
+                5px solid #7c3aed;
+        }
+
+
+        .comparison-pep {
+
+            background: #fef2f2;
+
+            padding: 25px;
+
+            border-radius: 18px;
+
+            border-left:
+                5px solid #dc2626;
+        }
+
+
+        .comparison-prep h4 {
+
+            color: #6d28d9;
+
+            font-size: 1.3rem;
+
+            margin-bottom: 10px;
+        }
+
+
+        .comparison-pep h4 {
+
+            color: #b91c1c;
+
+            font-size: 1.3rem;
+
+            margin-bottom: 10px;
+        }
+
+
+        .alert {
+
+            margin-top: 30px;
+
+            padding: 25px;
+
+            background: #fff7ed;
+
+            border-left:
+                6px solid #f97316;
+
+            border-radius: 18px;
+        }
+
+
+        .alert strong {
+
+            color: #c2410c;
+        }
+
+
+        /* =====================================================
+           IMAGEM PREP/PEP
+        ===================================================== */
+
+        .prep-image {
+
+            margin-top: 40px;
+
+            text-align: center;
+        }
+
+
+        .prep-image img {
+
+            max-width: 700px;
+
+            width: 100%;
+
+            margin: auto;
+
+            background: white;
+
+            padding: 20px;
+
+            border-radius: 25px;
+
+            box-shadow: var(--sombra);
+        }
+
+
+        .prep-image p {
+
+            margin-top: 12px;
+
+            color: #64748b;
+
+            font-size: 0.9rem;
+        }
+
+
+        /* =====================================================
+           GALERIA
+        ===================================================== */
+
+        .gallery {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(4, 1fr);
+
+            gap: 20px;
+        }
+
+
+        .gallery-item {
+
+            background: white;
+
+            border-radius: 20px;
+
+            overflow: hidden;
+
+            box-shadow: var(--sombra);
+
+            transition: 0.3s;
+        }
+
+
+        .gallery-item:hover {
+
+            transform: scale(1.03);
+        }
+
+
+        .gallery-item img {
+
+            width: 100%;
+
+            height: 220px;
+
+            object-fit: contain;
+
+            padding: 15px;
+
+            background: #f8fafc;
+        }
+
+
+        .gallery-item span {
+
+            display: block;
+
+            padding: 15px;
+
+            font-weight: bold;
+
+            color: #334e68;
+        }
+
+
+        /* =====================================================
+           RESPEITO
+        ===================================================== */
+
+        .respect {
+
+            text-align: center;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #ecfdf5,
+                    #f0fdf4
+                );
+        }
+
+
+        .heart {
+
+            font-size: 4rem;
+
+            margin-bottom: 15px;
+        }
+
+
+        .respect h2 {
+
+            font-size: 3rem;
+
+            color: #065f46;
+
+            margin-bottom: 20px;
+        }
+
+
+        .respect p {
+
+            max-width: 800px;
+
+            margin: auto;
+
+            color: #3f665a;
+
+            font-size: 1.1rem;
+        }
+
+
+        /* =====================================================
+           CONCLUSÃO
+        ===================================================== */
+
+        .conclusion {
+
+            background: #102a43;
+
+            color: white;
+
+            text-align: center;
+        }
+
+
+        .conclusion h2 {
+
+            font-size: 3rem;
+
+            margin-bottom: 25px;
+        }
+
+
+        .conclusion p {
+
+            max-width: 800px;
+
+            margin:
+                auto auto 30px;
+
+            color: #dbeafe;
+
+            font-size: 1.1rem;
+        }
+
+
+        .phrase {
+
+            display: inline-block;
+
+            padding: 18px 30px;
+
+            border:
+                1px solid
+                rgba(255,255,255,0.2);
+
+            border-radius: 50px;
+
+            color: #bae6fd;
+
+            font-weight: bold;
+        }
+
+
+        /* =====================================================
+           REFERÊNCIAS
+        ===================================================== */
+
+        .references {
+
+            background: #f8fafc;
+        }
+
+
+        .reference-list {
+
+            max-width: 900px;
+
+            margin: auto;
+
+            display: grid;
+
+            gap: 15px;
+        }
+
+
+        .reference {
+
+            background: white;
+
+            padding: 20px 25px;
+
+            border-radius: 15px;
+
+            box-shadow:
+                0 5px 20px
+                rgba(0,0,0,0.05);
+
+            border-left:
+                5px solid var(--azul);
+        }
+
+
+        .reference strong {
+
+            color: #102a43;
+        }
+
+
+        .reference a {
+
+            color: var(--azul);
+
+            word-break: break-word;
+        }
+
+
+        /* =====================================================
+           FOOTER
+        ===================================================== */
+
+        footer {
+
+            background: #071e2d;
+
+            color: #cbd5e1;
+
+            padding: 35px 25px;
+
+            text-align: center;
+        }
+
+
+        footer strong {
+
+            color: white;
+        }
+
+
+        /* =====================================================
+           BOTÃO TOPO
+        ===================================================== */
+
+        .top-button {
+
+            position: fixed;
+
+            right: 20px;
+
+            bottom: 20px;
+
+            width: 48px;
+            height: 48px;
+
+            border-radius: 50%;
+
+            background: var(--azul);
+
+            color: white;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            box-shadow:
+                0 10px 30px
+                rgba(0,0,0,0.2);
+
+            z-index: 100;
+
+            font-size: 1.2rem;
+        }
+
+
+        /* =====================================================
+           RESPONSIVIDADE
+        ===================================================== */
+
+        @media (max-width: 950px) {
+
+            .hero {
+
+                grid-template-columns: 1fr;
+
+                text-align: center;
+            }
+
+
+            .hero-text p {
+
+                margin-left: auto;
+
+                margin-right: auto;
+            }
+
+
+            .cards {
+
+                grid-template-columns:
+                    1fr 1fr;
+            }
+
+
+            .gallery {
+
+                grid-template-columns:
+                    1fr 1fr;
+            }
+
+
+            .split {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .prep-pep {
+
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+
+        @media (max-width: 650px) {
+
+            nav {
+
+                flex-direction: column;
+
+                gap: 15px;
+            }
+
+
+            .menu {
+
+                display: none;
+            }
+
+
+            section {
+
+                padding:
+                    65px 18px;
+            }
+
+
+            .cards {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .gallery {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .preservativos {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .comparison-grid {
+
+                grid-template-columns: 1fr;
+            }
+
+
+            .hero {
+
+                padding-left: 18px;
+
+                padding-right: 18px;
+            }
+
+
+            .hero-text h1 {
+
+                font-size: 3rem;
+            }
+
+
+            .respect h2,
+            .conclusion h2 {
+
+                font-size: 2.2rem;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body id="topo">
+
+
+<!-- =====================================================
+     CABEÇALHO
+====================================================== -->
+
+<header>
+
+    <nav>
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                ❤
+            </div>
+
+            Saúde Sexual
+
+        </div>
+
+
+        <div class="menu">
+
+            <a href="#ists">
+                ISTs
+            </a>
+
+            <a href="#prevencao">
+                Prevenção
+            </a>
+
+            <a href="#preservativos">
+                Preservativos
+            </a>
+
+            <a href="#testagem">
+                Testagem
+            </a>
+
+            <a href="#prep">
+                PrEP e PEP
+            </a>
+
+            <a href="#respeito">
+                Respeito
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- HERO -->
+
+    <div class="hero">
+
+        <div class="hero-text">
+
+            <span class="tag">
+                📚 Trabalho escolar
+            </span>
+
+
+            <h1>
+
+                Prevenção e
+
+                <span>
+                    Saúde Sexual
+                </span>
+
+                nas ISTs
+
+            </h1>
+
+
+            <p>
+
+                Informação, prevenção, testagem,
+                vacinação, tratamento, respeito e
+                responsabilidade são fundamentais
+                para uma vida sexual mais segura
+                e saudável.
+
+            </p>
+
+
+            <a
+                href="#ists"
+                class="btn btn-primary"
+            >
+
+                Conhecer o trabalho ↓
+
+            </a>
+
+        </div>
+
+
+        <div class="hero-card">
+
+            <div class="hero-card-image">
+
+                <img
+                    src="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/i/ist/imagens/ist_web.png"
+                    alt="Material educativo sobre ISTs"
+                >
+
+            </div>
+
+
+            <h3>
+                Informação é prevenção
+            </h3>
+
+
+            <p>
+
+                Conhecer as ISTs e as formas
+                de prevenção ajuda a cuidar
+                da saúde individual e coletiva.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<!-- =====================================================
+     SLIDE 1 — O QUE SÃO ISTs
+====================================================== -->
+
+<section id="ists">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span class="number">
+                01
+            </span>
+
+            <h2>
+                O que são ISTs?
+            </h2>
+
+            <p>
+
+                Infecções Sexualmente Transmissíveis
+                podem ser causadas por vírus,
+                bactérias e outros microrganismos.
+
+            </p>
+
+        </div>
+
+
+        <div class="split">
+
+
+            <div class="image-box">
+
+                <img
+                    src="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/i/ist/imagens/img-intro.png"
+                    alt="Ilustração educativa sobre ISTs"
+                >
+
+            </div>
+
+
+            <div class="content">
+
+                <h3>
+                    Infecções Sexualmente Transmissíveis
+                </h3>
+
+
+                <p>
+
+                    As ISTs são infecções que podem
+                    ser transmitidas principalmente
+                    por meio de relações sexuais sem
+                    proteção com uma pessoa infectada.
+
+                </p>
+
+
+                <p>
+
+                    Algumas também podem ser
+                    transmitidas por sangue contaminado
+                    ou da pessoa gestante para o bebê,
+                    dependendo da infecção.
+
+                </p>
+
+
+                <ul class="check-list">
+
+                    <li>
+                        <span class="check">✓</span>
+                        HIV
+                    </li>
+
+                    <li>
+                        <span class="check">✓</span>
+                        Sífilis
+                    </li>
+
+                    <li>
+                        <span class="check">✓</span>
+                        Gonorreia
+                    </li>
+
+                    <li>
+                        <span class="check">✓</span>
+                        Clamídia
+                    </li>
+
+                    <li>
+                        <span class="check">✓</span>
+                        HPV
+                    </li>
+
+                    <li>
+                        <span class="check">✓</span>
+                        Herpes
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SLIDE 2 — PREVENÇÃO
+====================================================== -->
+
+<section
+    id="prevencao"
+    class="blue-section"
+>
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span class="number">
+                02
+            </span>
+
+            <h2>
+                Como prevenir as ISTs?
+            </h2>
+
+            <p>
+
+                A prevenção combina diferentes
+                estratégias de cuidado.
+
+            </p>
+
+        </div>
+
+
+        <div class="cards">
+
+
+            <div class="card blue-card">
+
+                <div class="icon icon-blue">
+                    🛡️
+                </div>
+
+                <h3>
+                    Preservativos
+                </h3>
+
+                <p>
+
+                    Usar preservativos externos ou
+                    internos ajuda a reduzir o risco
+                    de transmissão de diversas ISTs.
+
+                </p>
+
+            </div>
+
+
+            <div class="card blue-card">
+
+                <div class="icon icon-green">
+                    💉
+                </div>
+
+                <h3>
+                    Vacinação
+                </h3>
+
+                <p>
+
+                    Manter a vacinação em dia,
+                    especialmente contra HPV e
+                    hepatite B, é uma importante
+                    estratégia de prevenção.
+
+                </p>
+
+            </div>
+
+
+            <div class="card blue-card">
+
+                <div class="icon icon-yellow">
+                    🧪
+                </div>
+
+                <h3>
+                    Testagem
+                </h3>
+
+                <p>
+
+                    Fazer testes quando houver
+                    possibilidade de exposição
+                    ajuda a identificar infecções.
+
+                </p>
+
+            </div>
+
+
+            <div class="card blue-card">
+
+                <div class="icon icon-red">
+                    🩸
+                </div>
+
+                <h3>
+                    Sangue
+                </h3>
+
+                <p>
+
+                    Não compartilhar agulhas ou
+                    objetos que possam entrar em
+                    contato com sangue.
+
+                </p>
+
+            </div>
+
+
+            <div class="card blue-card">
+
+                <div class="icon icon-purple">
+                    💊
+                </div>
+
+                <h3>
+                    PrEP e PEP
+                </h3>
+
+                <p>
+
+                    Existem estratégias específicas
+                    para prevenção do HIV, como PrEP
+                    e PEP.
+
+                </p>
+
+            </div>
+
+
+            <div class="card blue-card">
+
+                <div class="icon icon-green">
+                    👩‍⚕️
+                </div>
+
+                <h3>
+                    Orientação
+                </h3>
+
+                <p>
+
+                    Profissionais de saúde podem
+                    orientar sobre prevenção,
+                    testes e tratamento.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SLIDE 3 — PRESERVATIVOS
+====================================================== -->
+
+<section id="preservativos">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span class="number">
+                03
+            </span>
+
+            <h2>
+                Preservativos
+            </h2>
+
+            <p>
+
+                Uma das principais formas de prevenção
+                contra as ISTs.
+
+            </p>
+
+        </div>
+
+
+        <div class="preservativos">
+
+
+            <!-- EXTERNO -->
+
+            <div class="preservativo-card">
+
+                <img
+                    src="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/aids-hiv/imagens/img-preservativo.png"
+                    alt="Preservativo externo"
+                >
+
+
+                <div class="preservativo-content">
+
+                    <h3>
+                        🟢 Preservativo externo
+                    </h3>
+
+                    <p>
+
+                        É colocado sobre o pênis ereto
+                        antes do contato sexual e deve
+                        ser utilizado durante toda
+                        a relação.
+
+                    </p>
+
+                    <p>
+
+                        Deve ser utilizado um preservativo
+                        novo em cada relação sexual.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- INTERNO -->
+
+            <div class="preservativo-card">
+
+                <img
+                    src="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/i/ist/imagens/prevencao-icon.png"
+                    alt="Material educativo de prevenção"
+                >
+
+
+                <div class="preservativo-content">
+
+                    <h3>
+                        🔵 Preservativo interno
+                    </h3>
+
+                    <p>
+
+                        É uma opção de barreira que pode
+                        ser utilizada internamente e ajuda
+                        a reduzir o contato com secreções.
+
+                    </p>
+
+                    <p>
+
+                        Não deve ser utilizado junto com
+                        o preservativo externo no mesmo ato.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div
+            style="
+                margin-top:35px;
+                padding:25px;
+                border-radius:20px;
+                background:#fff7ed;
+                border-left:6px solid #f97316;
+            "
+        >
+
+            <strong>
+                ⚠️ Importante:
+            </strong>
+
+            <p>
+
+                O preservativo deve ser usado
+                corretamente e durante toda a
+                relação sexual.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SLIDE 4 — VACINAÇÃO E TESTAGEM
+====================================================== -->
+
+<section
+    id="testagem"
+    style="background:#eef6fb;"
+>
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span class="number">
+                04
+            </span>
+
+            <h2>
+                Vacinação e testagem
+            </h2>
+
+            <p>
+
+                Prevenir também significa se informar,
+                vacinar e fazer testes quando necessário.
+
+            </p>
+
+        </div>
+
+
+        <div class="cards">
+
+
+            <div class="card">
+
+                <div class="icon icon-green">
+                    💉
+                </div>
+
+                <h3>
+                    Vacinação contra HPV
+                </h3>
+
+                <p>
+
+                    A vacina contra o HPV é uma
+                    importante ferramenta de prevenção.
+
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="icon icon-blue">
+                    🧪
+                </div>
+
+                <h3>
+                    Testagem
+                </h3>
+
+                <p>
+
+                    Algumas ISTs podem não apresentar
+                    sintomas. Os testes ajudam a
+                    identificar possíveis infecções.
+
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="icon icon-yellow">
+                    🏥
+                </div>
+
+                <h3>
+                    Procure um serviço de saúde
+                </h3>
+
+                <p>
+
+                    Em caso de possibilidade de exposição,
+                    procure orientação profissional.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     GALERIA
+====================================================== -->
+
+<section>
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span class="number">
+                GALERIA
+            </span>
+
+            <h2>
+                Conhecendo as ISTs
+            </h2>
+
+            <p>
+
+                Imagens educativas relacionadas
+                às ISTs e à prevenção.
+
+            </p>
+
+        </div>
+
+
+        <div class="gallery">
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/i/ist/imagens/virus-icon.png"
+                    alt="Vírus"
+                >
+
+                <span>
+                    Infecções virais
+                </span>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/i/ist/imagens/bacteria_icon.png"
+                    alt="Bactéria"
+                >
+
+                <span>
+                    Infecções bacterianas
+                </span>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/i/ist/imagens/diagnostico-icon.png"
+                    alt="Diagnóstico"
+                >
+
+                <span>
+                    Diagnóstico
+                </span>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/i/ist/imagens/prevencao-icon.png"
+                    alt="Prevenção"
+                >
+
+                <span>
+                    Prevenção
+                </span>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/i/ist/imagens/icone-sinais-sintomas.png"
+                    alt="Sinais e sintomas"
+                >
+
+                <span>
+                    Sinais e sintomas
+                </span>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/i/ist/imagens/img-sintomas.png"
+                    alt="Sintomas"
+                >
+
+                <span>
+                    Sintomas
+                </span>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/i/ist/imagens/ist_thumb.png"
+                    alt="ISTs"
+                >
+
+                <span>
+                    Infecções Sexualmente Transmissíveis
+                </span>
+
+            </div>
+
+
+            <div class="gallery-item">
+
+                <img
+                    src="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/aids-hiv/imagens/hiv-icon.png"
+                    alt="HIV"
+                >
+
+                <span>
+                    HIV
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     PREP E PEP
+====================================================== -->
+
+<section
+    id="prep"
+    style="background:#f8fafc;"
+>
+
+    <div class="container">
+
+
+        <div class="section-title">
+
+            <span class="number">
+                05
+            </span>
+
+            <h2>
+                PrEP e PEP
+            </h2>
+
+            <p>
+
+                Duas estratégias importantes para
+                a prevenção do HIV.
+
+            </p>
+
+        </div>
+
+
+        <!-- DOIS CARDS -->
+
+        <div class="prep-pep">
+
+
+            <!-- PREP -->
+
+            <div class="prep-card">
+
+                <div class="icon icon-purple">
+                    💊
+                </div>
+
+
+                <h3>
+                    PrEP
+                </h3>
+
+
+                <h3 style="
+                    font-size:1rem;
+                    color:#7c3aed;
+                ">
+
+                    Profilaxia Pré-Exposição
+
+                </h3>
+
+
+                <p>
+
+                    A PrEP é uma estratégia de prevenção
+                    do HIV que utiliza medicamentos
+                    antes de uma possível exposição
+                    ao vírus.
+
+                </p>
+
+
+                <p>
+
+                    Ela é indicada para pessoas que não
+                    têm HIV e que podem estar expostas
+                    ao vírus, conforme avaliação e
+                    orientação do serviço de saúde.
+
+                </p>
+
+
+                <strong>
+
+                    💜 PrEP = antes da exposição
+
+                </strong>
+
+            </div>
+
+
+            <!-- PEP -->
+
+            <div class="pep-card">
+
+                <div class="icon icon-red">
+                    🚨
+                </div>
+
+
+                <h3>
+                    PEP
+                </h3>
+
+
+                <h3 style="
+                    font-size:1rem;
+                    color:#dc2626;
+                ">
+
+                    Profilaxia Pós-Exposição
+
+                </h3>
+
+
+                <p>
+
+                    A PEP é uma medida de prevenção
+                    de emergência utilizada depois de
+                    uma possível exposição ao HIV.
+
+                </p>
+
+
+                <p>
+
+                    Deve ser iniciada o mais rapidamente
+                    possível e, para o HIV, em até
+                    72 horas após a exposição.
+
+                </p>
+
+
+                <strong>
+
+                    ❤️ PEP = depois da exposição
+
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <!-- COMPARAÇÃO -->
+
+        <div class="comparison">
+
+            <h3>
+                PrEP × PEP
+            </h3>
+
+
+            <div class="comparison-grid">
+
+
+                <div class="comparison-prep">
+
+                    <h4>
+                        💜 PrEP
+                    </h4>
+
+                    <p>
+
+                        É utilizada <strong>antes</strong>
+                        de uma possível exposição ao HIV.
+
+                    </p>
+
+                </div>
+
+
+                <div class="comparison-pep">
+
+                    <h4>
+                        ❤️ PEP
+                    </h4>
+
+                    <p>
+
+                        É utilizada <strong>depois</strong>
+                        de uma possível exposição ao HIV
+                        e funciona como medida de emergência.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- ALERTA -->
+
+        <div class="alert">
+
+            <strong>
+                ⚠️ Atenção
+            </strong>
+
+
+            <p style="margin-top:8px;">
+
+                PrEP e PEP são estratégias específicas
+                para prevenção do HIV. Elas não
+                substituem o uso de preservativos
+                nem protegem contra todas as outras ISTs.
+
+            </p>
+
+
+            <p style="margin-top:10px;">
+
+                Em caso de possível exposição ao HIV,
+                procure um serviço de saúde o mais
+                rápido possível para receber orientação.
+
+            </p>
+
+        </div>
+
+
+        <!-- IMAGEM -->
+
+        <div class="prep-image">
+
+            <img
+                src="https://www.gov.br/saude/pt-br/composicao/svsa/cnie/imagens/prep-hiv.png/view"
+                alt="Material educativo sobre prevenção do HIV"
+            >
+
+
+            <p>
+                Fonte: Ministério da Saúde — Governo Federal.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     SLIDE 6 — SAÚDE SEXUAL DE QUEM TEM IST
+====================================================== -->
+
+<section>
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span class="number">
+                06
+            </span>
+
+            <h2>
+                Saúde sexual de quem tem uma IST
+            </h2>
+
+            <p>
+
+                Receber um diagnóstico não significa
+                perder o direito a uma vida saudável
+                e a relacionamentos.
+
+            </p>
+
+        </div>
+
+
+        <div class="cards">
+
+
+            <div class="card">
+
+                <div class="icon icon-blue">
+                    👩‍⚕️
+                </div>
+
+                <h3>
+                    Buscar atendimento
+                </h3>
+
+                <p>
+
+                    Ao receber um diagnóstico, é importante
+                    procurar atendimento e seguir corretamente
+                    as orientações dos profissionais de saúde.
+
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="icon icon-green">
+                    ❤️
+                </div>
+
+                <h3>
+                    Cuidar da saúde
+                </h3>
+
+                <p>
+
+                    Ter uma IST não torna ninguém menos
+                    importante, menos digno ou “sujo”.
+
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <div class="icon icon-purple">
+                    🤝
+                </div>
+
+                <h3>
+                    Evitar preconceito
+                </h3>
+
+                <p>
+
+                    Informação, acolhimento e respeito
+                    ajudam as pessoas a procurarem
+                    ajuda e tratamento.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     RESPEITO
+====================================================== -->
+
+<section
+    id="respeito"
+    class="respect"
+>
+
+    <div class="container">
+
+        <div class="heart">
+            ❤️
+        </div>
+
+
+        <h2>
+            Saúde sexual também envolve respeito
+        </h2>
+
+
+        <p>
+
+            Saúde sexual não significa apenas evitar
+            doenças. Ela também envolve informação,
+            responsabilidade, respeito, consentimento
+            e cuidado com o próprio corpo e com o corpo
+            da outra pessoa.
+
+        </p>
+
+
+        <br>
+
+
+        <p>
+
+            Conversar sobre prevenção e fazer escolhas
+            responsáveis contribui para uma vida sexual
+            mais segura e saudável.
+
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     CONCLUSÃO
+====================================================== -->
+
+<section class="conclusion">
+
+    <div class="container">
+
+        <h2>
+            Conclusão
+        </h2>
+
+
+        <p>
+
+            Prevenir ISTs é uma responsabilidade
+            compartilhada. Usar métodos de prevenção,
+            manter as vacinas em dia, realizar testes
+            quando necessário e buscar atendimento
+            de saúde são atitudes que ajudam a
+            proteger a saúde individual e coletiva.
+
+        </p>
+
+
+        <div class="phrase">
+
+            💙 Informação e prevenção
+            são formas de cuidado.
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     REFERÊNCIAS
+====================================================== -->
+
+<section class="references">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <span class="number">
+                FONTES
+            </span>
+
+
+            <h2>
+                Referências
+            </h2>
+
+
+            <p>
+
+                Materiais consultados para
+                a elaboração do trabalho.
+
+            </p>
+
+        </div>
+
+
+        <div class="reference-list">
+
+
+            <div class="reference">
+
+                <strong>
+                    Ministério da Saúde —
+                    Infecções Sexualmente Transmissíveis
+                </strong>
+
+                <br>
+
+                <a
+                    href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/i/ist"
+                    target="_blank"
+                >
+
+                    gov.br/saude — IST
+
+                </a>
+
+            </div>
+
+
+            <div class="reference">
+
+                <strong>
+                    Ministério da Saúde —
+                    Prevenção das ISTs
+                </strong>
+
+                <br>
+
+                <a
+                    href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/i/ist/prevencao/prevencao"
+                    target="_blank"
+                >
+
+                    gov.br/saude — Prevenção
+
+                </a>
+
+            </div>
+
+
+            <div class="reference">
+
+                <strong>
+                    Ministério da Saúde —
+                    Preservativos
+                </strong>
+
+                <br>
+
+                <a
+                    href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/aids-hiv/use-preservativo"
+                    target="_blank"
+                >
+
+                    gov.br/saude — Preservativos
+
+                </a>
+
+            </div>
+
+
+            <div class="reference">
+
+                <strong>
+                    Ministério da Saúde — PrEP
+                </strong>
+
+                <br>
+
+                <a
+                    href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/aids-hiv/prep"
+                    target="_blank"
+                >
+
+                    gov.br/saude — PrEP
+
+                </a>
+
+            </div>
+
+
+            <div class="reference">
+
+                <strong>
+                    Ministério da Saúde — PEP
+                </strong>
+
+                <br>
+
+                <a
+                    href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/aids-hiv/pep"
+                    target="_blank"
+                >
+
+                    gov.br/saude — PEP
+
+                </a>
+
+            </div>
+
+
+            <div class="reference">
+
+                <strong>
+                    Ministério da Saúde —
+                    Galeria de imagens sobre ISTs
+                </strong>
+
+                <br>
+
+                <a
+                    href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/i/ist/imagens"
+                    target="_blank"
+                >
+
+                    gov.br/saude — Imagens IST
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     RODAPÉ
+====================================================== -->
+
+<footer>
+
+    <p>
+
+        <strong>
+            Prevenção e Saúde Sexual nas ISTs
+        </strong>
+
+    </p>
+
+
+    <p>
+        Trabalho escolar • 2026
+    </p>
+
+
+    <br>
+
+
+    <p style="font-size:0.85rem;">
+
+        Imagens e informações de referência:
+        Ministério da Saúde — Governo Federal.
+
+    </p>
+
+</footer>
+
+
+<!-- =====================================================
+     BOTÃO VOLTAR AO TOPO
+====================================================== -->
+
+<a
+    href="#topo"
+    class="top-button"
+    aria-label="Voltar ao topo"
+>
+
+    ↑
+
+</a>
+
+
+</body>
+
+</html>
